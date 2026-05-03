@@ -1,0 +1,134 @@
+.networth-card {
+  background: linear-gradient(135deg, #064e3b 0%, #065f46 60%, #064e3b 100%);
+  border-radius: var(--radius);
+  border: 1px solid rgba(52,211,153,0.25);
+  padding: 22px;
+  position: relative;
+  overflow: hidden;
+}
+
+.nw-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 6px;
+}
+
+.nw-amount {
+  font-family: 'Sora', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+.nw-amount.pos { color: #6ee7b7; }
+.nw-amount.neg { color: #fca5a5; }
+
+.nw-row {
+  display: flex;
+  gap: 20px;
+}
+
+.nw-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nw-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.nw-dot.green { background: var(--green); }
+.nw-dot.red { background: var(--red); }
+
+.nw-sub { font-size: 11px; color: rgba(255,255,255,0.45); }
+.nw-val { font-size: 14px; font-weight: 700; color: white; font-family: 'Sora', sans-serif; }
+
+.wallet-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  gap: 12px;
+}
+
+.wc-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.wc-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wc-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.wc-note {
+  font-size: 12px;
+  color: var(--text3);
+  margin-top: 2px;
+}
+
+.wc-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wc-balance {
+  font-family: 'Sora', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.wc-balance.neg { color: var(--red) !important; }
+
+.wc-actions {
+  display: flex;
+  gap: 4px;
+}
+
+/* Wallet type picker */
+.wallet-type-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.wallet-type-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg3);
+  border: 1.5px solid var(--border);
+  color: var(--text2);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s;
+  text-align: left;
+}
+
+.wallet-type-btn.selected {
+  border-color: var(--accent);
+  background: rgba(124,106,247,0.15);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.wallet-type-btn:active { transform: scale(0.97); }
